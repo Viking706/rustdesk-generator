@@ -1,5 +1,4 @@
 name: Build RustDesk for Windows x86_64
-runs-on: self-hosted
 on:
   workflow_call:
     inputs:
